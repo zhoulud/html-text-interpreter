@@ -1,0 +1,30 @@
+\begindocument
+# Test des formatages combinés
+
+Texte normal suivi de *texte italique* et de **texte en gras**.
+
+**Texte en gras contenant du *texte italique* à l'intérieur**
+
+*Texte italique contenant du **texte en gras** à l'intérieur*
+
+## Test des liens hypertextes avec formatage
+
+Voici un [lien normal](https://example.com) sans formatage.
+
+Voici un [**lien en gras**](https://example.com) avec formatage.
+
+Voici un [*lien en italique*](https://example.com) avec formatage.
+
+Voici un [**lien en gras avec du *texte italique* dedans**](https://example.com) avec formatage combiné.
+
+## Test des couleurs avec formatage
+
+\color{FF0000}{Texte rouge simple}
+
+\color{0000FF}{**Texte bleu en gras**}
+
+\color{00FF00}{*Texte vert en italique*}
+
+\color{800080}{**Texte violet en gras avec du *texte italique* à l'intérieur**}
+
+\enddocument

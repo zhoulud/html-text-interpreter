@@ -1,0 +1,15 @@
+\begindocument
+# Test items imbriqués complexes
+
+\item Un item simple.
+\item {
+     Et un item complexe.
+  
+     Il contient:
+  
+    \item des paragraphes
+    \item et des sous-items.
+}
+
+\item Un autre item simple.
+\enddocument

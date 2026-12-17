@@ -1,0 +1,13 @@
+\define{\gas}{*Grammaires et Analyse Syntaxique*}
+\define{\lien}{[liens hypertexte](https://fr.wikipedia.org/wiki/Hyperlien)}
+\define{\BleuCanard}{FF0000}
+\begindocument
+## Compte rendu du projet de \gas
+
+\item Nous avons implémenté des *macros*,
+\item et de \color{\BleuCanard}{jolies couleurs} !
+\item\lien
+
+\enddocument
+
+Sagq

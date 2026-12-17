@@ -1,0 +1,7 @@
+\begindocument
+# Les balises <h1> sont importantes en HTML
+
+De mêmes pour <p> et tout autres commandees utilisant des chevrons
+
+## La question est "Comment sont gérées les '<' et '>'?"
+\enddocument

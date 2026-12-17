@@ -1,0 +1,14 @@
+\begindocument
+# Test des couleurs
+
+Du texte normal suivi de \color{FF0000}{texte en rouge}.
+
+Un paragraphe avec du texte \color{00FF00}{en vert} et du texte \color{0000FF}{en bleu}.
+
+Du texte \color{FF0000}{en rouge} et \color{0000FF}{en bleu}.
+
+## Test avancé
+
+\item Un élément de liste normal
+\item Un élément avec du texte \color{FF00FF}{en magenta}
+\enddocument

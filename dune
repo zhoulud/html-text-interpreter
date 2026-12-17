@@ -1,0 +1,10 @@
+(executable
+ (name main))
+
+(menhir
+ (modules parser)
+ (infer true)
+ (flags --explain --dump))
+
+(ocamllex
+ (modules lexer))
